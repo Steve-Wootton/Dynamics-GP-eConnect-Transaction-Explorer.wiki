@@ -10,7 +10,7 @@ The Settings form allows for the configuration of two database connection string
    
    ![Data Link Property Buttons Highlighted](https://github.com/srw42/eConnect-Transaction-Explorer/blob/main/Settings_Form_With_Connection_String_Builder_Buttons_Highlighed.png "Data Link Property Buttons Highlighted")  
    
-   #### Data Link Properties Form
+   ## Data Link Properties Form
    The Data Link Properties form allows you to interactively build database connection strings.
       * **Provider Tab** 
       
@@ -25,10 +25,13 @@ The Settings form allows for the configuration of two database connection string
  
          ![Connection Tab](https://github.com/srw42/eConnect-Transaction-Explorer/blob/main/Data_Link_Properties_Form_Connection_Tab.png "Connection Tab")
 
-           Click on the OK button to return to the Settings form. The database connection field will now be populated. Repeat with the other database connection field.
+   Click on the OK button to return to the Settings form. The database connection field will now be populated. Repeat with the other database connection field.
    
    ![Settings Form With Color Buttons Highlighted](https://github.com/srw42/eConnect-Transaction-Explorer/blob/main/Settings_Form_With_Color_Buttons_Highlighed.png "Settings Form With Color Buttons Highlighted")
-   
+
+Note - the status strip at the bottom-left of the Main form should show the database names that you have configured above:
+
+   ![Status Strip with Database Names](https://github.com/srw42/eConnect-Transaction-Explorer/blob/main/Status_Strip_With_Database_Names.png?raw=true "Status Strip with Database Names") 
 # Path to the Configuration Files
 The eConnect Transaction Explorer installs several configuration files that are automatically placed in a subfolder beneath the main application folder. This configuration setting is provided in case there is a need to move these files somewhere else.
 
@@ -38,7 +41,3 @@ The eConnect Transaction Explorer installs several configuration files that are 
 The eConnecct XML Display is part of the Main form and displays the eConnect XML that will be sent to GP. These settings allow the colors to be adjusted.
 
    ![Settings Form With Connection Strings Populated](https://github.com/srw42/eConnect-Transaction-Explorer/blob/main/Settings_Form_With_Connection_Strings_Populated.png "Settings Form With Connection Strings Populated")
-   
-5. The status strip at the bottom-left of the main form should show the database names that you have configured above:
-
-   ![Status Strip with Database Names](https://github.com/srw42/eConnect-Transaction-Explorer/blob/main/Status_Strip_With_Database_Names.png?raw=true "Status Strip with Database Names")
