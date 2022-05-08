@@ -67,7 +67,7 @@ Open Date:
 Note that today's date is used as a default value for a date field.
 
 ### Get Next Value From GP
-There are some data value cells that can be populated by the next available value in GP. These are indicated by a button with a curved down-arrow icon. Clicking on the button will get the next available value from GP. 
+There are some data value cells that can be populated by the next available value in GP, such as the GL number or the next SOP number. These are indicated by a button with a curved down-arrow icon. Clicking on the button will get the next available value from GP. 
 
    ![Next Value Closed](https://github.com/srw42/eConnect-Transaction-Explorer/blob/main/Main_Form_Editor_GetNextValue_Closed.png?raw=true "Next Value Closed") 
    
@@ -76,7 +76,7 @@ A popup window will appear asking for verification. Clicking on the OK button wi
    ![Next Value Open](https://github.com/srw42/eConnect-Transaction-Explorer/blob/main/Main_Form_Editor_GetNextValue_Open.png?raw=true "Next Value Open") 
 
 ### Value Lookups From GP
-There are some data value cells that can be populated by querying for an existing value in GP. These are indicated by a button with a magnifying glass icon. Clicking on the button will cause the Lookup form to be displayed. 
+There are some data value cells that can be populated by querying for an existing value in GP, such as customer information, tax information, etc. These are indicated by a button with a magnifying glass icon. Clicking on the button will cause the Lookup form to be displayed. 
 
    ![Lookup Value Closed](https://github.com/srw42/eConnect-Transaction-Explorer/blob/main/Main_Form_Editor_LookupValue_Closed.png?raw=true "Lookup Value Closed") 
 
