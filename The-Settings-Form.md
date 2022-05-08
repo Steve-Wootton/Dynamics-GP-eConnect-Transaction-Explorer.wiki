@@ -1,7 +1,7 @@
 
 The Settings form allows for the configuration of two database connection strings, the path to the application's configuration files, and settings that allow the colors of the eConnect XML display.
 
-### Database Connection Strings
+# Database Connection Strings
 1. The application needs two database connection strings to be defined, one for the DYNAMICS database and a second for the desired company database. The DYNAMICS connection string is displayed first with the company connection string beneath.
 
    ![Settings Form With Connection Strings Highlighted](https://github.com/srw42/eConnect-Transaction-Explorer/blob/main/Settings_Form_With_Connection_Strings_Highlighed.png?raw=true "Settings Form With Connection Strings Highlighted")  
@@ -29,12 +29,12 @@ The Settings form allows for the configuration of two database connection string
    
    ![Settings Form With Color Buttons Highlighted](https://github.com/srw42/eConnect-Transaction-Explorer/blob/main/Settings_Form_With_Color_Buttons_Highlighed.png "Settings Form With Color Buttons Highlighted")
    
-### Path to the Configuration Files
+# Path to the Configuration Files
 The eConnect Transaction Explorer installs several configuration files that are automatically placed in a subfolder beneath the main application folder. This configuration setting is provided in case there is a need to move these files somewhere else.
 
    ![Settings Form With Configuration Folder Highlighted](https://github.com/srw42/eConnect-Transaction-Explorer/blob/main/Settings_Form_With_Config_Files_Folder_Highlighted.png "Settings Form With Configuration Folder Highlighted")
 
-### eConnect XML Display Colors
+# eConnect XML Display Colors
 The eConnecct XML Display is part of the Main form and displays the eConnect XML that will be sent to GP. These settings allow the colors to be adjusted.
 
    ![Settings Form With Connection Strings Populated](https://github.com/srw42/eConnect-Transaction-Explorer/blob/main/Settings_Form_With_Connection_Strings_Populated.png "Settings Form With Connection Strings Populated")
