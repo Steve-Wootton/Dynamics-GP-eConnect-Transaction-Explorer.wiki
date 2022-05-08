@@ -15,4 +15,4 @@ Download and run the msi file.
    
       ![Finish](https://github.com/srw42/eConnect-Transaction-Explorer/blob/main/Setup_4.png "Finish") 
    
-Run the eConnect Transaction Explorer application. Because this is the first time the application has been run, it needs to know how to connect to the database. The Settings form will be displayed and the database connection strings will be empty. Please see the Settings page for more information about setting up connection strings.
+You will need to configure the database connection strings in order for the eConnect Transaction Explorer to function properly. To do this, run the eConnect Transaction Explorer application. The Settings form will be automatically displayed and the database connection strings will be empty. Please see the Settings page for more information about setting up connection strings.
