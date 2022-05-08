@@ -1,5 +1,4 @@
-## Installation
-1. Download and run the msi file.
+Download and run the msi file.
   * Click Next on the installation wizard form:
   
       ![Welcome To The eConnect Transaction Explorer Installation Wizard](https://github.com/srw42/eConnect-Transaction-Explorer/blob/main/Setup_1.png "Welcome To The eConnect Transaction Explorer Installation Wizard")  
@@ -16,4 +15,4 @@
    
       ![Finish](https://github.com/srw42/eConnect-Transaction-Explorer/blob/main/Setup_4.png "Finish") 
    
-4. Run the eConnect Transaction Explorer application. Because this is the first time the application has been run, it needs to know how to connect to the database. The Settings form will be displayed and the database connection strings will be empty. Please see the Settings page for more information about setting up connection strings.
+Run the eConnect Transaction Explorer application. Because this is the first time the application has been run, it needs to know how to connect to the database. The Settings form will be displayed and the database connection strings will be empty. Please see the Settings page for more information about setting up connection strings.
