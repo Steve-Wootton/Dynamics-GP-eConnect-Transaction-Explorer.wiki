@@ -1,6 +1,4 @@
-# The Results Area
-
-The Results Area will display information about transactions that succeed or fail, and if they failed then why they failed.
+The Results will display information about transactions that succeed or fail, and if they fail then why they fail.
 
 When we execute the GL transaction shown in the eConnect XML display, it succeeds:
 
