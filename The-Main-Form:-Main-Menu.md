@@ -20,6 +20,7 @@ This will save the current contents of the eConnect Transaction Explorer to a st
    ![Main Menu - Edit](https://github.com/srw42/eConnect-Transaction-Explorer/blob/main/Main_Form_Main_Menu_Edit.png?raw=true "Main Menu - Edit") 
 
 ## Settings
+Selecting Edit->Settings will launch the Settings Form, which is described in a separate section.
 
 # eConnect Transactions
 This will create a new, empty eConnect transation. If the application is currently editing another eConnect transaction, the user will be prompted to save it before editing a new transaction.
