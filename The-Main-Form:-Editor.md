@@ -17,10 +17,10 @@ For example, the ACTNUMST and DSCRIPTN elements have been checked under the GLTr
 
 Note that required elements are displayed with bold text and a darker background while normal elements are displayed with regular text and a lighter background.
 
-# Line Items
+# Line Item Nodes
 In eConnect, there can be more than one line item for a transaction. Therefore, the editor allows for the creation, duplication, and deletion of these line items.
 
-> **Note that the ability to create, duplicate, and delete nodes is only available for eConnect nodes that are line item nodes.**
+> **Note that the ability to create, duplicate, and delete nodes is only available for eConnect line item nodes.**
 
 ## Selected Checkbox and Item Number For Line Items
 In the upper-left corner of each line item is a checkbox and a number:
@@ -35,20 +35,23 @@ Looking at the GLTransactionLineInsert node in the editor, there are three icons
 
    ![Main Form - Editor - Create, Duplicate, And Delete Controls](https://github.com/srw42/eConnect-Transaction-Explorer/blob/main/Main_Form_Editor_Create_Duplicate_And_Delete_Controls.png?raw=true "Main Form - Editor - Create, Duplicate, And Delete Controls") 
 
+These icons are disabled and are grayed out for non-line item nodes.
+
 ## Creating a New Node
-Clicking on the create button will create a new eConnect node in the editor. This new node will not contain any data. The new node will appear beneath any existing nodes and may require you to scroll down to find. It will display the same elements as the first node.
+Clicking on the create button will create a new eConnect node in the editor. This new node will not contain any data. The new node will appear beneath any existing nodes and may require you to scroll down to find it.
 
 ## Duplicating One or More Nodes
-In order to duplicate an eConnect node, you must first select the node, or nodes, to duplicate and then click on the duplicate button. You select the nodes to duplicate by checking the checkbox above the node. New nodes will be created beneath any existing nodes and will be exact copies of the selected nodes. Note that you can select any or all nodes to be duplicated.
+In order to duplicate an eConnect node, you must first select the node, or nodes, to duplicate and then click on the duplicate button. You select the nodes to duplicate by checking the checkbox above the node. New nodes will be created beneath any existing nodes and will contain the same data as the selected nodes. Note that you can select any or all nodes to be duplicated.
 
 ## Deleting One or More Nodes
-Just as you need to select nodes to be duplicated, you can select nodes to be deleted. Again, check the checkbox to the upper left of the node you want to delete, the click on the delete button. Subsequent nodes will be renumbered.
+In order to delete an eConnect node, you must first select the node, or nodes, to delete and then click on the delete button. You select the nodes to delete by checking the checkbox above the node. Subsequent nodes will be renumbered.
 
 # Entering Data
 The Value cells in each displayed grid allow you to enter relevant data, as defined by the contents of the type and description cells. For example, if the type is a numeric, then non-numeric data entry will be ignored.
 ## General Entry
-Some value cells are special purpose. These are indicated by a button on the right side of the cell. These types of cells are discussed below.
-General entry cells do not have a button on the right side. These are usually string or numeric cells that allow for a wide variety of data to be entered.
+Some value cells are special purpose. These are indicated by a button with an icon on the right side of the value cell. These types of cells are discussed below.
+
+General entry cells do not have a button on the right side. These are usually string or numeric cells that allow for a wide variety of data to be entered. To enter or modify a value in these cells, simply click in the cell and type.
 ## Combo Box Values
 The combo box value cells are indicated by a down-arrow button on the right side of the cell. Clicking on this down arrow button will cause the combo box list to open and display the available values. The user can then select one of the values.
 
@@ -93,9 +96,11 @@ Please refer to the The Lookup Form page for more information about how the Look
 
 # Copying Values Between eConnect Nodes
 
-In the above example, we used the customer lookup to populate several customer related eConnect elements in the SOP header. The SOP line items also contain customer elements. Rather than having to repeat the lookup for each line item, the values in the header can be replicated to the line items. Since the header also contains other elements that are in the line items, such as the SOPTYPE, SOPNUMBE, and DOCDATE, multiple items can be replicated in one operation.
+Data that is entered for one eConnect node often must be replicated to other eConnect nodes. For example, header nodes often contain values that must match values in line item nodes. Manually entering the same information in several places can be tedious and error prone.
 
-To replicate values in one eConnect node (source node), to all other nodes (target nodes), select the eConnect elements to replicate and click the Replicate button. In the following example, these elements have been selected:
+To simplify this process, values can easily be replicated. In the following example, values that have been used to populate a SOP header will be replicated to each of the line items.
+
+To replicate values in one eConnect node (source node), to all other nodes (target nodes), select the elements to replicate and click the Replicate button. In the following example, these elements have been selected:
   * SOPTYPE
   * DOCID
   * SOPNUMBE
@@ -117,7 +122,7 @@ Looking at the line item, we can see that several of the elements have values th
 
    ![Main Form_Editor_SopLineIvcInsert_Replicate_End](https://github.com/srw42/eConnect-Transaction-Explorer/blob/main/Main_Form_Editor_SopLineIvcInsert_Replicate_End.png?raw=true "Main Form Editor SopLineIvcInsert Replicate End")
 
-> I have set up synonyms for the following sets of names:
+> Note that I have set up synonyms for the following sets of names:
 > * PHONE1, PHNUMBR1
 > * PHONE2, PHNUMBR2
 > * PHONE3, PHNUMBR3
@@ -127,6 +132,7 @@ Looking at the line item, we can see that several of the elements have values th
 > * BCHTOTAL, DOCAMT
 > I have no doubt that there are others. Please let me know what they are when you encounter them.
 
-Two final details:
+Three final details:
 * Replication occurs whether a target node is visible or not, and whether an individual element is visible or not. Therefore, you can replicate a value and then at some later point enable a node that was not previously visible, and it will contain replicated value. In our above example with a SOP transaction, if we enabled the taSopDistribution node in the Tree to add it to the Editor, we would find that it is already populated with the values for SOPTYPE, SOPNUMBE, and CUSTNMBR. 
-* Only visible items are saved to a file. Therefore, if we disable the taSopDistribution node and then save everything to a file, the file will not contain a taSopDistribution node. Loading the file back into the application will result in the taSopDistribution node being empty.
+* Only visible items are saved to a file. Therefore, if we disable the taSopDistribution node and then save everything to a file, the file will not contain a taSopDistribution node. Loading the file back into the application will result in the taSopDistribution node being empty. Now, if the taSopDistribution node is enabled it will be completely empty.
+* There are no restrictions on which nodes are the source nodes for a replication. We could have just as easily replicated data from a line item instead of a header. Note that care should be taken when replicating from a line item. If each line item should have unique data for a particular element, replicating that element will cause all line items to be updated to the same value. For example, replicating an account number in a line item will cause all line items to have that same account number.
