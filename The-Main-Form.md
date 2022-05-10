@@ -1,12 +1,12 @@
-The Main form contains five main areas: the Header Area, the Tree Area, the Editor Area, the XML Display Area, and the Results Area.
+The Main form contains five main areas: the Header, the Tree, the Editor, the eConnect XML Display, and the Results.
 
    ![Main Form With Areas Highlighted](https://github.com/srw42/eConnect-Transaction-Explorer/blob/main/Main_Form_With_Areas_Highlighted.png?raw=true "Main Form With Areas Highlighted")
 
-### The Header Area
-The Header Area displays the current eConnect Schema and Transaction Type, and the current filename.
+### The Header
+The Header displays the current eConnect Schema and Transaction Type, and the current filename.
 
-### The Tree Area
-When an eConnect transaction has been selected, the contents of the eConnect transaction will be displayed in the Tree Area. Each taXXX eConnect node will be listed. These eConnect nodes can be expanded and their eConnect elements will be displayed.
+### The Tree
+When an eConnect transaction has been selected, the contents of the eConnect transaction will be displayed in the Tree. Each taXXX eConnect node will be listed. These eConnect nodes can be expanded and their eConnect elements will be displayed.
 
 Here are three examples. On the left is a GLTransactionType, which is composed of six eConnect nodes. All of the nodes are closed and none have been checked. Checked nodes will be discussed further below.
 
@@ -18,19 +18,19 @@ On the right is the same GLTransactionType, but this time the Line node has been
 | ----------------------- | ---------------------------- | -------------------------- |
 | ![GL Transaction - Closed](https://github.com/srw42/eConnect-Transaction-Explorer/blob/main/Tree_Area_GL_Transaction_Closed.png) | ![GL Transaction - Header Open](https://github.com/srw42/eConnect-Transaction-Explorer/blob/main/Tree_Area_GL_Transaction_taGLTransactionHeaderInsert_Open.png) | ![GL Transaction - Line Open](https://github.com/srw42/eConnect-Transaction-Explorer/blob/main/Tree_Area_GL_Transaction_taGLTransactionLineInsert_Items_Open.png) |
 
-### The Editor Area
+### The Editor
 #### Selecting eConnect Nodes to Edit
-Checking an eConnect node in the Tree Area will cause the eConnect node to be displayed in the Editor Area. Each eConnect node is contained in its own tab.
+Checking an eConnect node in the Tree will cause the eConnect node to be displayed in the Editor. Each eConnect node is contained in its own tab.
 
-In the following example, the taGLTransactionHeaderInsert and the taGLTransactionLineInsert_Items nodes are checked, and there is now a corresponding tab in the Editor Area for both. The currently selected tab is highlighted with yellow text.
+In the following example, the taGLTransactionHeaderInsert and the taGLTransactionLineInsert_Items nodes are checked, and there is now a corresponding tab in the Editor for both. The currently selected tab is highlighted with yellow text.
 
    ![Main Form GLTransactionHeaderInsert Intial](https://github.com/srw42/eConnect-Transaction-Explorer/blob/main/Main_Form_GLTransactionHeaderInsert_Initial.png?raw=true "Main Form GLTransactionHeaderInsert Intial") 
 
    ![Main Form GLTransactionLineInsert Intial](https://github.com/srw42/eConnect-Transaction-Explorer/blob/main/Main_Form_GLTransactionLineInsert_Initial.png?raw=true "Main Form GLTransactionLineInsert Intial") 
 
-Since we are starting with an empty slate, only the required elements are currently displayed in the editor. This can be changed by expanding one of the eConnect nodes in the Tree Area and checking an element. As soon as it is checked it will be displayed in the editor.
+Since we are starting with an empty slate, only the required elements are currently displayed in the editor. This can be changed by expanding one of the eConnect nodes in the Tree and checking an element. As soon as it is checked it will be displayed in the editor.
 
-For example, the ACTNUMST and DSCRIPTN elements have been checked under the GLTransactionLineInsert node in the Tree Area, and are now displayed in the editor.
+For example, the ACTNUMST and DSCRIPTN elements have been checked under the GLTransactionLineInsert node in the Tree, and are now displayed in the editor.
 
    ![Main Form GLTransactionLineInsert Account And Description Checked](https://github.com/srw42/eConnect-Transaction-Explorer/blob/main/Main_Form_GLTransactionLineInsert_Account_And_Description_Checked.png?raw=true "Main Form GLTransactionLineInsert Account And Description Checked") 
 
@@ -189,21 +189,21 @@ Two final details:
 * Only visible items are saved to a file. Therefore, if we disable the taSopDistribution node and then save everything to a file, the file will not contain a taSopDistribution node. Loading the file back into the application will result in the taSopDistribution node being empty.
 
 
-### The eConnect XML Display Area
-The eConnect XML Display Area keeps a running representation of the current eConnect XML message. Changes in the Editor will be immediately reflected in the XML Display Area.
-The contents of the eConnect XML Display Area are selectable and copyable, but are not modifiable.
-The contents of the eConnect XML Display Area are identical to the contents of a file that has been saved by the eConnect Transaction Explorer.
+### The eConnect XML Display
+The eConnect XML Display keeps a running representation of the current eConnect XML message. Changes in the Editor will be immediately reflected in the XML Display.
+The contents of the eConnect XML Display are selectable and copyable, but are not modifiable.
+The contents of the eConnect XML Display are identical to the contents of a file that has been saved by the eConnect Transaction Explorer.
 
 #### Execute Button
-Clicking on the Execute button will attempt to execute the eConnect XML. Whether the data is commited or not is controled by the Commit Successful Transaction Checkbox that is described below. The results of the execution are displayed in the Results Area.
+Clicking on the Execute button will attempt to execute the eConnect XML. Whether the data is commited or not is controled by the Commit Successful Transaction Checkbox that is described below. The results of the execution are displayed in the Results.
 
-Executing an eConnect transaction in the eConnect Transaction Explorer is a bit different than normal. Each eConnect node is executed regardless of prior errors. For example, you have an GL transaction with four line items, and the first and third line item reference non-existant account numbers. Normally, all transactions would stop after the first invalid account number was encountered. The eConnect Transaction Explorer works differently and will continue to process line items even when the first failed with an invalid account number. The end result will be two line items that failed and two others that succeeded. All of this will be displayed in the Results Area.
+Executing an eConnect transaction in the eConnect Transaction Explorer is a bit different than normal. Each eConnect node is executed regardless of prior errors. For example, you have an GL transaction with four line items, and the first and third line item reference non-existant account numbers. Normally, all transactions would stop after the first invalid account number was encountered. The eConnect Transaction Explorer works differently and will continue to process line items even when the first failed with an invalid account number. The end result will be two line items that failed and two others that succeeded. All of this will be displayed in the Results.
 
 #### Commit Successful Transaction Checkbox
 The Commit Successful Transaction checkbox controls whether the executing eConnect transaction is actually commited to the database or not. So long as the Commit Successful Transaction checkbox is not checked, the transaction will not be commited to the database. This allows the user to test various situations without actually changing the contents of the database.
 
 #### Copy to Clipboard Button
-The eConnect XML Display Area has a Copy to Clipboard button that will copy the contents of the eConnect XML Display Area to the clipboard.
+The eConnect XML Display has a Copy to Clipboard button that will copy the contents of the eConnect XML Display to the clipboard.
 
 
 #### Example - GL Transaction With Two Line Items
@@ -213,9 +213,9 @@ Here is an exmple. We have a GL transaction with a header and two line items. Th
 
    ![Main_Form_Editor_And_XML_GLLineItems](https://github.com/srw42/eConnect-Transaction-Explorer/blob/main/Main_Form_Editor_And_XML_GLLineItems.png?raw=true "Main Form Editor and XML GLLineItems")
 
-### The Results Area
+### The Results
 
-The Results Area will display information about transactions that succeed or fail, and if they failed then why they failed.
+The Results will display information about transactions that succeed or fail, and if they failed then why they failed.
 
 When we execute the GL transaction above, it succeeds:
 
@@ -232,7 +232,7 @@ The first message identifies the account number in the first line item as being 
 Note that leaving an element with an empty value can also cause errors. All visible elements should have a value.
 
 #### Copy to Clipboard Button
-The Results Area has a Copy to Clipboard button that will copy the contents of the Results Area to the clipboard.
+The Results has a Copy to Clipboard button that will copy the contents of the Results to the clipboard.
 
 ## Main Menu
 ### File
@@ -250,7 +250,7 @@ This will save the current contents of the eConnect Transaction Explorer to a st
 ### eConnect Transactions
 This will create a new, empty eConnect transation. If the application is currently editing another eConnect transaction, the user will be prompted to save it before editing a new transaction.
 
-Clicking on eConnect Transactions in the main menu will cause a dropdown menu to appear. This menu will contain a list of transaction schemas. Each schema  has an additional dropdown menu with a list of possible transaction types. Selecting one will populate the Tree with the set of eConnect nodes for the selected transaction type. None of the eConnect nodes will be selected, and the Editor, eConnect XML, and Results Areas will be empty. The Header will display the current schema and transaction type.
+Clicking on eConnect Transactions in the main menu will cause a dropdown menu to appear. This menu will contain a list of transaction schemas. Each schema  has an additional dropdown menu with a list of possible transaction types. Selecting one will populate the Tree with the set of eConnect nodes for the selected transaction type. None of the eConnect nodes will be selected, and the Editor, eConnect XML, and Resultss will be empty. The Header will display the current schema and transaction type.
 
 Below is an example showing the "GL - General Ledger" schema selected and the submenu of available GL transaction types.
 
