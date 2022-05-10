@@ -2,11 +2,11 @@
 
 The Results Area will display information about transactions that succeed or fail, and if they failed then why they failed.
 
-When we execute the GL transaction above, it succeeds:
+When we execute the GL transaction shown in the eConnect XML display, it succeeds:
 
    ![Main_Form_XML_And_Results_GL_Successful](https://github.com/srw42/eConnect-Transaction-Explorer/blob/main/Main_Form_XML_And_Results_GL_Successful.png?raw=true "Main Form XML and Results GL Successful")
 
-Note that there are three successul messages shown, one for each of the two line items and the third for the header. The Commit Successful Transaction checkbox is not checked, so although the transaction was executed the data was not actually saved in the database.
+Note that there are three successful messages shown, one for each of the two line items and the third for the header. The Commit Successful Transaction checkbox is not checked, so although the transaction was executed the data was not actually saved in the database.
 
 Suppose we modify the account number in the first line item by changing the last digit from 0 to 1. Executing the transaction now will result in two error messages and one success message:
 
