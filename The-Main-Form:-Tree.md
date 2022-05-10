@@ -1,5 +1,5 @@
-### The Tree Area
-When an eConnect transaction has been selected, the contents of the eConnect transaction will be displayed in the Tree Area. Each taXXX eConnect node will be listed. These eConnect nodes can be expanded and their eConnect elements will be displayed.
+### The Tree
+When an eConnect transaction has been selected, the contents of the eConnect transaction will be displayed in the Tree. Each taXXX eConnect node will be listed. These eConnect nodes can be expanded and their eConnect elements will be displayed.
 
 Here are three examples. On the left is a GLTransactionType, which is composed of six eConnect nodes. All of the nodes are closed and none have been checked. Checked nodes will be discussed further below.
 
