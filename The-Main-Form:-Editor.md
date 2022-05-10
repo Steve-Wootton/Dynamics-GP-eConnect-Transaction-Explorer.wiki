@@ -17,11 +17,19 @@ For example, the ACTNUMST and DSCRIPTN elements have been checked under the GLTr
 
 Note that required elements are displayed with bold text and a darker background while normal elements are displayed with regular text and a lighter background.
 
-# Create, Duplicate, and Delete Controls For Line Items
-
+# Line Items
 In eConnect, there can be more than one line item for a transaction. Therefore, the editor allows for the creation, duplication, and deletion of these line items.
 
 > **Note that the ability to create, duplicate, and delete nodes is only available for eConnect nodes that are line item nodes.**
+
+## Selected Checkbox and Item Number For Line Items
+In the upper-left corner of each line item is a checkbox and a number:
+
+   ![Main Form - Editor - Selected Checkbox And Item Number](https://github.com/srw42/eConnect-Transaction-Explorer/blob/main/Main_Form_GLTransactionLineInsert_Initial_Selected_Checkbox_and_Item_Number.png?raw=true "Main Form - Editor - Selected Checkbox and Item Number") 
+
+The checkbox is for selecting line items for duplication or deletion while the number is the index of the item. The first line item has a number of zero, the second line item has a number of one, and so on. Deleting a line item will cause subsequent line items to be renumbered.
+
+## Create, Duplicate, and Delete Controls For Line Items
 
 Looking at the GLTransactionLineInsert node in the editor, there are three icons just above the grid. From left to right, these buttons create new nodes, duplicate selected nodes, and delete selected nodes.
 
@@ -31,10 +39,10 @@ Looking at the GLTransactionLineInsert node in the editor, there are three icons
 Clicking on the create button will create a new eConnect node in the editor. This new node will not contain any data. The new node will appear beneath any existing nodes and may require you to scroll down to find. It will display the same elements as the first node.
 
 ## Duplicating One or More Nodes
-In order to duplicate an eConnect node, you must first select the node, or nodes, to duplicate and then click on the duplicate button. You select the nodes to duplicate by checking the checkbox above the node. New nodes will be created beneath any existing nodes and will be exact copies of the selected nodes.
+In order to duplicate an eConnect node, you must first select the node, or nodes, to duplicate and then click on the duplicate button. You select the nodes to duplicate by checking the checkbox above the node. New nodes will be created beneath any existing nodes and will be exact copies of the selected nodes. Note that you can select any or all nodes to be duplicated.
 
 ## Deleting One or More Nodes
-Just as you need to select nodes to be duplicated, you need to select nodes to be deleted. Again, check the checkbox to the upper left of the node you want to delete, the click on the delete button. Remaining nodes may be renumbered.
+Just as you need to select nodes to be duplicated, you can select nodes to be deleted. Again, check the checkbox to the upper left of the node you want to delete, the click on the delete button. Subsequent nodes will be renumbered.
 
 # Entering Data
 The Value cells in each displayed grid allow you to enter relevant data, as defined by the contents of the type and description cells. For example, if the type is a numeric, then non-numeric data entry will be ignored.
