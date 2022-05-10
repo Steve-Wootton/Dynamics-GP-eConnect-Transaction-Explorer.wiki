@@ -15,6 +15,8 @@ For example, the ACTNUMST and DSCRIPTN elements have been checked under the GLTr
 
    ![Main Form GLTransactionLineInsert Account And Description Checked](https://github.com/srw42/eConnect-Transaction-Explorer/blob/main/Main_Form_GLTransactionLineInsert_Account_And_Description_Checked.png?raw=true "Main Form GLTransactionLineInsert Account And Description Checked") 
 
+Note that required elements are displayed with bold text and a darker background while normal elements are displayed with regular text and a lighter background.
+
 # Create, Duplicate, and Delete Controls For Line Items
 
 In eConnect, there can be more than one line item for a transaction. Therefore, the editor allows for the creation, duplication, and deletion of these line items.
