@@ -1,4 +1,3 @@
-
 The Settings form allows for the configuration of two database connection strings, the path to the application's configuration files, and settings that allow the colors of the eConnect XML display.
 
 # Database Connection Strings
