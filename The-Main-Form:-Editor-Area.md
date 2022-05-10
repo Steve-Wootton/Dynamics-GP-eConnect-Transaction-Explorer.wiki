@@ -2,9 +2,9 @@
 The Editor Area is the most complex part of the user interface. It is where the values for eConnect nodes and elements are entered.
 
 ## Selecting eConnect Nodes to Edit
-Checking an eConnect node in the Tree Area will cause the eConnect node to be displayed in the Editor Area. Each eConnect node is contained in its own tab.
+Checking an eConnect node in the Tree will cause the eConnect node to be displayed in the Editor. Each eConnect node is contained in its own Editor tab.
 
-In the following example, the taGLTransactionHeaderInsert and the taGLTransactionLineInsert_Items nodes are checked, and there is now a corresponding tab in the Editor Area for both. The currently selected tab is highlighted with yellow text.
+In the following example, the taGLTransactionHeaderInsert and the taGLTransactionLineInsert_Items nodes are checked, and there are now corresponding tabs in the Editor for both. The currently selected tab is highlighted with yellow text.
 
    ![Main Form GLTransactionHeaderInsert Intial](https://github.com/srw42/eConnect-Transaction-Explorer/blob/main/Main_Form_GLTransactionHeaderInsert_Initial.png?raw=true "Main Form GLTransactionHeaderInsert Intial") 
 
