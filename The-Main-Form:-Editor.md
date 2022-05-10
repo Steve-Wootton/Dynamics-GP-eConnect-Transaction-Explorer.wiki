@@ -1,7 +1,6 @@
-# The Editor
 The Editor is the most complex part of the user interface. It is where the values for eConnect nodes and elements are entered.
 
-## Selecting eConnect Nodes to Edit
+# Selecting eConnect Nodes to Edit
 Checking an eConnect node in the Tree will cause the eConnect node to be displayed in the Editor. Each eConnect node is contained in its own Editor tab.
 
 In the following example, the taGLTransactionHeaderInsert and the taGLTransactionLineInsert_Items nodes are checked, and there are now corresponding tabs in the Editor for both. The currently selected tab is highlighted with yellow text.
@@ -16,7 +15,7 @@ For example, the ACTNUMST and DSCRIPTN elements have been checked under the GLTr
 
    ![Main Form GLTransactionLineInsert Account And Description Checked](https://github.com/srw42/eConnect-Transaction-Explorer/blob/main/Main_Form_GLTransactionLineInsert_Account_And_Description_Checked.png?raw=true "Main Form GLTransactionLineInsert Account And Description Checked") 
 
-## Create, Duplicate, and Delete Controls For Line Items
+# Create, Duplicate, and Delete Controls For Line Items
 
 In eConnect, there can be more than one line item for a transaction. Therefore, the editor allows for the creation, duplication, and deletion of these line items.
 
@@ -26,21 +25,21 @@ Looking at the GLTransactionLineInsert node in the editor, there are three icons
 
    ![Main Form - Editor - Create, Duplicate, And Delete Controls](https://github.com/srw42/eConnect-Transaction-Explorer/blob/main/Main_Form_Editor_Create_Duplicate_And_Delete_Controls.png?raw=true "Main Form - Editor - Create, Duplicate, And Delete Controls") 
 
-### Creating a New Node
+## Creating a New Node
 Clicking on the create button will create a new eConnect node in the editor. This new node will not contain any data. The new node will appear beneath any existing nodes and may require you to scroll down to find. It will display the same elements as the first node.
 
-### Duplicating One or More Nodes
+## Duplicating One or More Nodes
 In order to duplicate an eConnect node, you must first select the node, or nodes, to duplicate and then click on the duplicate button. You select the nodes to duplicate by checking the checkbox above the node. New nodes will be created beneath any existing nodes and will be exact copies of the selected nodes.
 
-### Deleting One or More Nodes
+## Deleting One or More Nodes
 Just as you need to select nodes to be duplicated, you need to select nodes to be deleted. Again, check the checkbox to the upper left of the node you want to delete, the click on the delete button. Remaining nodes may be renumbered.
 
-## Entering Data
+# Entering Data
 The Value cells in each displayed grid allow you to enter relevant data, as defined by the contents of the type and description cells. For example, if the type is a numeric, then non-numeric data entry will be ignored.
-### General Entry
+## General Entry
 Some value cells are special purpose. These are indicated by a button on the right side of the cell. These types of cells are discussed below.
 General entry cells do not have a button on the right side. These are usually string or numeric cells that allow for a wide variety of data to be entered.
-### Combo Box Values
+## Combo Box Values
 The combo box value cells are indicated by a down-arrow button on the right side of the cell. Clicking on this down arrow button will cause the combo box list to open and display the available values. The user can then select one of the values.
 
 Closed Combobox:
@@ -53,7 +52,7 @@ Open Combobox:
 
 Note that only those values that are described in the Description column are available to select.
 
-### Date Values
+## Date Values
 The date value cells are indicated by a  will present a pop-up calendar when the cell contains a date. A date value can only be entered by selecting the desired date in the calendar.
 
 Closed Date:
@@ -66,7 +65,7 @@ Open Date:
 
 Note that today's date is used as a default value for a date field.
 
-### Get Next Value From GP
+## Get Next Value From GP
 There are some data value cells that can be populated by the next available value in GP, such as the GL number or the next SOP number. These are indicated by a button with a curved down-arrow icon. Clicking on the button will get the next available value from GP. 
 
    ![Next Value Closed](https://github.com/srw42/eConnect-Transaction-Explorer/blob/main/Main_Form_Editor_GetNextValue_Closed.png?raw=true "Next Value Closed") 
@@ -75,14 +74,14 @@ A popup window will appear asking for verification. Clicking on the OK button wi
 
    ![Next Value Open](https://github.com/srw42/eConnect-Transaction-Explorer/blob/main/Main_Form_Editor_GetNextValue_Open.png?raw=true "Next Value Open") 
 
-### Value Lookups From GP
+## Value Lookups From GP
 There are some data value cells that can be populated by querying for an existing value in GP, such as customer information, tax information, etc. These are indicated by a button with a magnifying glass icon. Clicking on the button will cause the Lookup form to be displayed. 
 
    ![Lookup Value Closed](https://github.com/srw42/eConnect-Transaction-Explorer/blob/main/Main_Form_Editor_LookupValue_Closed.png?raw=true "Lookup Value Closed") 
 
 Please refer to the The Lookup Form page for more information about how the Lookup form works.
 
-## Copying Values Between eConnect Nodes
+# Copying Values Between eConnect Nodes
 
 In the above example, we used the customer lookup to populate several customer related eConnect elements in the SOP header. The SOP line items also contain customer elements. Rather than having to repeat the lookup for each line item, the values in the header can be replicated to the line items. Since the header also contains other elements that are in the line items, such as the SOPTYPE, SOPNUMBE, and DOCDATE, multiple items can be replicated in one operation.
 
