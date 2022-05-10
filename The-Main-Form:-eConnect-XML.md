@@ -1,8 +1,11 @@
-# The eConnect XML Display
-The eConnect XML Display keeps a running representation of the current eConnect XML message. Changes in the Editor will be immediately reflected in the XML Display.
+The eConnect XML keeps a running representation of the current eConnect XML message. Changes in the Editor will be immediately reflected in the XML.
 
 The contents of the eConnect XML Display Area are selectable and copyable, but are not modifiable.
 The contents of the eConnect XML Display Area are identical to the contents of a file that has been saved by the eConnect Transaction Explorer.
+
+There are three eConnect controls: the Execute button, the Clear button and a Copy To Clipboard button.
+
+   ![Main_Form_eConnect_XML_Controls](https://github.com/srw42/eConnect-Transaction-Explorer/blob/main/Main_Form_eConnect_XML_Controls.png?raw=true "Main Form eConnect XML Controls")
 
 ## Execute Button
 Clicking on the Execute button will attempt to execute the eConnect XML. Whether the data is commited or not is controled by the Commit Successful Transaction Checkbox that is described below. The results of the execution are displayed in the Results Area.
@@ -13,8 +16,7 @@ Executing an eConnect transaction in the eConnect Transaction Explorer is a bit 
 The Commit Successful Transaction checkbox controls whether the executing eConnect transaction is actually commited to the database or not. So long as the Commit Successful Transaction checkbox is not checked, the transaction will not be commited to the database. This allows the user to test various situations without actually changing the contents of the database.
 
 ## Copy to Clipboard Button
-The eConnect XML Display Area has a Copy to Clipboard button that will copy the contents of the eConnect XML Display Area to the clipboard.
-
+The eConnect XML Display Area has a Copy to Clipboard button that will copy the contents of the eConnect XML Display to the clipboard.
 
 ## Example - GL Transaction With Two Line Items
 Here is an exmple. We have a GL transaction with a header and two line items. The contents of the Editor are reflected in the eConnect XML:
