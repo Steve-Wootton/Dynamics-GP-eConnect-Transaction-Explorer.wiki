@@ -31,3 +31,4 @@ Below is an example showing the "GL - General Ledger" schema selected and the su
 
    ![Select eConnect Transactions](https://github.com/srw42/eConnect-Transaction-Explorer/blob/main/Select_eConnect_Transaction.png?raw=true "Select eConnect Transactions") 
    
+Selecting a new eConnect transaction while an eConnect transaction is currently loaded will result in a request to save the current transaction, but only if there have been changes made to the current transaction.
