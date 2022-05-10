@@ -1,5 +1,5 @@
-# The Editor Area
-The Editor Area is the most complex part of the user interface. It is where the values for eConnect nodes and elements are entered.
+# The Editor
+The Editor is the most complex part of the user interface. It is where the values for eConnect nodes and elements are entered.
 
 ## Selecting eConnect Nodes to Edit
 Checking an eConnect node in the Tree will cause the eConnect node to be displayed in the Editor. Each eConnect node is contained in its own Editor tab.
@@ -10,9 +10,9 @@ In the following example, the taGLTransactionHeaderInsert and the taGLTransactio
 
    ![Main Form GLTransactionLineInsert Intial](https://github.com/srw42/eConnect-Transaction-Explorer/blob/main/Main_Form_GLTransactionLineInsert_Initial.png?raw=true "Main Form GLTransactionLineInsert Intial") 
 
-Since we are starting with an empty slate, only the required elements are currently displayed in the editor. This can be changed by expanding one of the eConnect nodes in the Tree Area and checking an element. As soon as it is checked it will be displayed in the editor.
+Since we are starting with an empty slate, only the required elements are currently displayed in the editor. This can be changed by expanding one of the eConnect nodes in the Tree and checking an element. As soon as it is checked it will be displayed in the editor.
 
-For example, the ACTNUMST and DSCRIPTN elements have been checked under the GLTransactionLineInsert node in the Tree Area, and are now displayed in the editor.
+For example, the ACTNUMST and DSCRIPTN elements have been checked under the GLTransactionLineInsert node in the Tree, and are now displayed in the editor.
 
    ![Main Form GLTransactionLineInsert Account And Description Checked](https://github.com/srw42/eConnect-Transaction-Explorer/blob/main/Main_Form_GLTransactionLineInsert_Account_And_Description_Checked.png?raw=true "Main Form GLTransactionLineInsert Account And Description Checked") 
 
