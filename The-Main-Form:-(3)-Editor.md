@@ -21,35 +21,6 @@ For example, the ACTNUMST and DSCRIPTN elements have been checked under the GLTr
 
 Note that required elements are displayed with bold text and a darker background while normal elements are displayed with regular text and a lighter background.
 
-# Line Item Nodes
-In eConnect, there can be more than one line item for a transaction. Therefore, the editor allows for the creation, duplication, and deletion of these line items.
-
-> **Note that the ability to create, duplicate, and delete nodes is only available for eConnect line item nodes.**
-
-## Selected Checkbox and Item Number For Line Items
-In the upper-left corner of each line item node in the Editor there is a checkbox and a number:
-
-   ![Main Form - Editor - Selected Checkbox And Item Number](https://github.com/srw42/eConnect-Transaction-Explorer/blob/main/Main_Form_GLTransactionLineInsert_Initial_Selected_Checkbox_and_Item_Number.png?raw=true "Main Form - Editor - Selected Checkbox and Item Number") 
-
-The checkbox is for selecting line items for duplication or deletion while the number is the index of the item. The first line item has a number of zero, the second line item has a number of one, and so on. Deleting a line item will cause subsequent line items to be renumbered.
-
-## Create, Duplicate, and Delete Controls For Line Items
-
-Looking at the GLTransactionLineInsert node in the editor, there are three icons just above the grid. From left to right, these buttons create new nodes, duplicate selected nodes, and delete selected nodes.
-
-   ![Main Form - Editor - Create, Duplicate, And Delete Controls](https://github.com/srw42/eConnect-Transaction-Explorer/blob/main/Main_Form_Editor_Create_Duplicate_And_Delete_Controls.png?raw=true "Main Form - Editor - Create, Duplicate, And Delete Controls") 
-
-These icons are disabled and are grayed out for non-line item nodes.
-
-### Creating a New Node
-Clicking on the create button will create a new eConnect node in the editor. This new node will not contain any data. The new node will appear beneath any existing nodes and may require you to scroll down to find it.
-
-### Duplicating One or More Nodes
-In order to duplicate an eConnect node, you must first select the node, or nodes, to duplicate and then click on the duplicate button. You select the nodes to duplicate by checking the checkbox above the node. New nodes will be created beneath any existing nodes and will contain the same data as the selected nodes. Note that you can select any or all nodes to be duplicated.
-
-### Deleting One or More Nodes
-In order to delete an eConnect node, you must first select the node, or nodes, to delete and then click on the delete button. You select the nodes to delete by checking the checkbox above the node. Subsequent nodes will be renumbered.
-
 # Entering Data into a Value Cell
 The Value cells in each displayed grid allow you to enter relevant data, as defined by the contents of the type and description cells. For example, if the type is a numeric, then non-numeric data entry will be ignored.
 
@@ -99,6 +70,36 @@ There are some data value cells that can be populated by querying for an existin
    ![Lookup Value Closed](https://github.com/srw42/eConnect-Transaction-Explorer/blob/main/Main_Form_Editor_LookupValue_Closed.png?raw=true "Lookup Value Closed") 
 
 Please refer to the The Lookup Form page for more information about how the Lookup form works.
+# Line Item Nodes
+In eConnect, there can be more than one line item for a transaction. Therefore, the editor allows for the creation, duplication, and deletion of these line items.
+
+> **Note that the ability to create, duplicate, and delete nodes is only available for eConnect line item nodes.**
+
+## Selected Checkbox and Item Number For Line Items
+In the upper-left corner of each line item node in the Editor there is a checkbox and a number:
+
+   ![Main Form - Editor - Selected Checkbox And Item Number](https://github.com/srw42/eConnect-Transaction-Explorer/blob/main/Main_Form_GLTransactionLineInsert_Initial_Selected_Checkbox_and_Item_Number.png?raw=true "Main Form - Editor - Selected Checkbox and Item Number") 
+
+The checkbox is for selecting line items for duplication or deletion while the number is the index of the item. The first line item has a number of zero, the second line item has a number of one, and so on. Deleting a line item will cause subsequent line items to be renumbered.
+
+## Create, Duplicate, and Delete Controls For Line Items
+
+Looking at the GLTransactionLineInsert node in the editor, there are three icons just above the grid. From left to right, these buttons create new nodes, duplicate selected nodes, and delete selected nodes.
+
+   ![Main Form - Editor - Create, Duplicate, And Delete Controls](https://github.com/srw42/eConnect-Transaction-Explorer/blob/main/Main_Form_Editor_Create_Duplicate_And_Delete_Controls.png?raw=true "Main Form - Editor - Create, Duplicate, And Delete Controls") 
+
+These icons are disabled and are grayed out for non-line item nodes.
+
+### Creating a New Node
+Clicking on the create button will create a new eConnect node in the editor. This new node will not contain any data. The new node will appear beneath any existing nodes and may require you to scroll down to find it.
+
+### Duplicating One or More Nodes
+In order to duplicate an eConnect node, you must first select the node, or nodes, to duplicate and then click on the duplicate button. You select the nodes to duplicate by checking the checkbox above the node. New nodes will be created beneath any existing nodes and will contain the same data as the selected nodes. Note that you can select any or all nodes to be duplicated.
+
+### Deleting One or More Nodes
+In order to delete an eConnect node, you must first select the node, or nodes, to delete and then click on the delete button. You select the nodes to delete by checking the checkbox above the node. Subsequent nodes will be renumbered.
+
+
 
 # Copying Values Between eConnect Nodes
 
