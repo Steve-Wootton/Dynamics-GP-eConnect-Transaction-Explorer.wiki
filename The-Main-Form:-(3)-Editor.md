@@ -50,12 +50,14 @@ In order to duplicate an eConnect node, you must first select the node, or nodes
 ### Deleting One or More Nodes
 In order to delete an eConnect node, you must first select the node, or nodes, to delete and then click on the delete button. You select the nodes to delete by checking the checkbox above the node. Subsequent nodes will be renumbered.
 
-# Entering Data
+# Entering Data into a Value Cell
 The Value cells in each displayed grid allow you to enter relevant data, as defined by the contents of the type and description cells. For example, if the type is a numeric, then non-numeric data entry will be ignored.
+
 ## General Entry
 Some value cells are special purpose. These are indicated by a button with an icon on the right side of the value cell. These types of cells are discussed below.
 
 General entry cells do not have a button on the right side. These are usually string or numeric cells that allow for a wide variety of data to be entered. To enter or modify a value in these cells, simply click in the cell and type.
+
 ## Combo Box Values
 The combo box value cells are indicated by a down-arrow button on the right side of the cell. Clicking on this down arrow button will cause the combo box list to open and display the available values. The user can then select one of the values.
 
