@@ -1,4 +1,3 @@
-# eConnect Transaction Explorer
 The eConnect Transaction Explorer is a graphical front end application for Microsoft Dynamics GP eConnect.
 
 ## Overview
