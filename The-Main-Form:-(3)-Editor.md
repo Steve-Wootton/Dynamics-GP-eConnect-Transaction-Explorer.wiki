@@ -3,13 +3,17 @@ The Editor is the most complex part of the user interface. It is where the value
 # Selecting eConnect Nodes to Edit
 Checking an eConnect node in the Tree will cause the eConnect node to be displayed in the Editor. Each eConnect node is contained in its own Editor tab.
 
+Simple nodes, such as header nodes, have only one level in the Tree. Checking the checkbox for the node in the Tree will add the node to the editor.
+
+Line item nodes have an extra level in the Tree. The checkbox for this extra level will automatically follow the checked status of the main checkbox.
+
 In the following example, the taGLTransactionHeaderInsert and the taGLTransactionLineInsert_Items nodes are checked, and there are now corresponding tabs in the Editor for both. The currently selected tab is highlighted with yellow text.
 
    ![Main Form GLTransactionHeaderInsert Intial](https://github.com/srw42/eConnect-Transaction-Explorer/blob/main/Main_Form_GLTransactionHeaderInsert_Initial.png?raw=true "Main Form GLTransactionHeaderInsert Intial") 
 
    ![Main Form GLTransactionLineInsert Intial](https://github.com/srw42/eConnect-Transaction-Explorer/blob/main/Main_Form_GLTransactionLineInsert_Initial.png?raw=true "Main Form GLTransactionLineInsert Intial") 
 
-Since we are starting with an empty slate, only the required elements are currently displayed in the editor. This can be changed by expanding one of the eConnect nodes in the Tree and checking an element. As soon as it is checked it will be displayed in the editor.
+Since we are just starting with the transaction, only the required elements are currently displayed in the editor. This can be changed by expanding one of the eConnect nodes in the Tree and checking an element. As soon as it is checked it will be displayed in the editor.
 
 For example, the ACTNUMST and DSCRIPTN elements have been checked under the GLTransactionLineInsert node in the Tree, and are now displayed in the editor.
 
@@ -23,7 +27,7 @@ In eConnect, there can be more than one line item for a transaction. Therefore, 
 > **Note that the ability to create, duplicate, and delete nodes is only available for eConnect line item nodes.**
 
 ## Selected Checkbox and Item Number For Line Items
-In the upper-left corner of each line item is a checkbox and a number:
+In the upper-left corner of each line item node in the Editor there is a checkbox and a number:
 
    ![Main Form - Editor - Selected Checkbox And Item Number](https://github.com/srw42/eConnect-Transaction-Explorer/blob/main/Main_Form_GLTransactionLineInsert_Initial_Selected_Checkbox_and_Item_Number.png?raw=true "Main Form - Editor - Selected Checkbox and Item Number") 
 
@@ -37,13 +41,13 @@ Looking at the GLTransactionLineInsert node in the editor, there are three icons
 
 These icons are disabled and are grayed out for non-line item nodes.
 
-## Creating a New Node
+### Creating a New Node
 Clicking on the create button will create a new eConnect node in the editor. This new node will not contain any data. The new node will appear beneath any existing nodes and may require you to scroll down to find it.
 
-## Duplicating One or More Nodes
+### Duplicating One or More Nodes
 In order to duplicate an eConnect node, you must first select the node, or nodes, to duplicate and then click on the duplicate button. You select the nodes to duplicate by checking the checkbox above the node. New nodes will be created beneath any existing nodes and will contain the same data as the selected nodes. Note that you can select any or all nodes to be duplicated.
 
-## Deleting One or More Nodes
+### Deleting One or More Nodes
 In order to delete an eConnect node, you must first select the node, or nodes, to delete and then click on the delete button. You select the nodes to delete by checking the checkbox above the node. Subsequent nodes will be renumbered.
 
 # Entering Data
