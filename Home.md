@@ -11,7 +11,7 @@ The eConnect Transaction Explorer is an application that allows the user to easi
 ## Features
 * Explore eConnect transactions.
 * Select any eConnect transaction to test or execute.
-* Within the eConnect transaction, select any combination of eConnect nodes (taXXX).
+* Within an eConnect transaction, select any combination of eConnect nodes (taXXX).
 * Within the selected eConnect nodes, select any combination of elements (fields).
 * Populate the selected eConnect elements with data.
   * Use a pop-up calendar to populate date fields.
