@@ -9,17 +9,20 @@ The eConnect Transaction Explorer is an application that allows the user to easi
 ![Sample GL Transaction](https://github.com/srw42/eConnect-Transaction-Explorer/blob/main/Sample_GL_Transaction.png?raw=true "Sample GL Transaction")
 
 ## Features
-* Explore all eConnect transactions.
+* Explore eConnect transactions.
 * Select any eConnect transaction to test or execute.
-* Select any combination of eConnect nodes (taXXX) within the current transaction.
-* Select any combination of eConnect elements (fields) to display.
+* Within the eConnect transaction, select any combination of eConnect nodes (taXXX).
+* Within the selected eConnect nodes, select any combination of elements (fields).
 * Populate the selected eConnect elements with data.
-  * Date fields are selectable via a pop-up calendar.
-  * Fields that are limited to a set of values, such as SOPTYPE, are selectable via a combo box.
+  * Use a pop-up calendar to populate date fields.
+  * Use a combo box populate fields that are limited to a set of values, such as SOPTYPE.
   * Query for pre-existing data within GP, such as available Batch IDs, Currency IDs, etc.
-  * Get the next available ID value for GL, RM, SOP, etc. transactions.
-* Test the current eConnect transaction against GP without commiting any data.
-* Errors from each eConnect nodes are reported independently of other nodes. For example, if you have a GL transaction with multiple distributions and several of the distributions have invalid account numbers or account indexes, each invalid account will be reported.
+  * Get the next available value for JRNENTRY, SOPNUMBE, etc. elements.
+* View and copy the eConnect XML for a transaction.
+* Test an eConnect transaction against GP without commiting any data.
+* View multiple transaction errors instead of a single error. For example, if you have a GL transaction with multiple distributions and several of the distributions have invalid account numbers or account indexes, each invalid account will be reported instead of only the first.
 * When satisfied with the entered data, you can execute the transaction and commit the data to GP.
+* Save transactions to a file.
+* Load transactions from a file, whether saved by the eConnect Transaction Editor or by other applications.
 
 Please see the Installation section for instructions on how to install the eConnect Transaction Explorer.
