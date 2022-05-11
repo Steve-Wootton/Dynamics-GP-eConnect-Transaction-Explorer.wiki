@@ -1,10 +1,4 @@
-The Results will display information about transactions that succeed or fail, and if they fail then why they fail.
-
-There are two Results controls: the Clear button and a Copy To Clipboard button.
-
-   ![Main_Form_Results_Controls](https://github.com/srw42/eConnect-Transaction-Explorer/blob/main/Main_Form_Results_Controls.png?raw=true "Main Form Results Controls")
-
-Clicking the Clear button will clear the Results. Clicking the Copy To Clipboard button will copy the contents of the Results to the clipboard.
+The Results will display information about transactions that succeed or fail. If a transaction fails then diagnostic information about the failure will also be displayed.
 
 When we execute the GL transaction shown in the eConnect XML display, it succeeds:
 
@@ -20,5 +14,13 @@ The first message identifies the account number in the first line item as being 
 
 Note that leaving an element with an empty value in the editor can also cause errors. All visible elements should have a value.
 
-## Copy to Clipboard Button
-The Results Area has a Copy to Clipboard button that will copy the contents of the Results Area to the clipboard.
+## Controls
+There are two Results controls: the Clear button and a Copy To Clipboard button.
+
+   ![Main_Form_Results_Controls](https://github.com/srw42/eConnect-Transaction-Explorer/blob/main/Main_Form_Results_Controls.png?raw=true "Main Form Results Controls")
+
+### Clear Button
+Clicking the Clear button will clear the Results. 
+
+### Copy to Clipboard Button
+Clicking the Copy To Clipboard button will copy the contents of the Results to the clipboard.
