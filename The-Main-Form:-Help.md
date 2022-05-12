@@ -8,4 +8,6 @@ Clicking on About will cause the About form to be displayed.
 
    ![About Form](https://github.com/srw42/eConnect-Transaction-Explorer/blob/main/About_Form.png?raw=true "About Form")
 
+This form contains information about image files (icons8.com) and third-party software (the Custom Tab Control and the Advanced DataGridView control). It also identifies the folder where the application is currently creating trace files. The Explore Here button will open a copy of the Windows File Explorer in this folder.
+
 Clicking on "Software License" will cause the Software License form to be displayed.
