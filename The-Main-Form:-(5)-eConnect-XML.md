@@ -22,6 +22,8 @@ The eConnect XML Display Area has a Copy to Clipboard button that will copy the 
 ## Example - GL Transaction With Two Line Items
 Here is an exmple. We have a GL transaction with a header and two line items. The contents of the Editor are reflected in the eConnect XML:
 
+Here is the header in the Editor and in the eConnect XML:
    ![Main_Form_Editor_And_XML_GLHeader](https://github.com/srw42/eConnect-Transaction-Explorer/blob/main/Main_Form_Editor_And_XML_GLHeader.png?raw=true "Main Form Editor and XML GLHeader")
 
+Here are the line items in the Editor and in the eConnect XML:
    ![Main_Form_Editor_And_XML_GLLineItems](https://github.com/srw42/eConnect-Transaction-Explorer/blob/main/Main_Form_Editor_And_XML_GLLineItems.png?raw=true "Main Form Editor and XML GLLineItems")
