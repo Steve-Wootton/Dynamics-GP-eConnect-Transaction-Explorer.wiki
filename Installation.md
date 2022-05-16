@@ -1,3 +1,4 @@
+* Navigate to the Releases page and select a release.
 * Download the ZIP file.
 * Extract and run the MSI file.
   * Click Next on the installation wizard form:
