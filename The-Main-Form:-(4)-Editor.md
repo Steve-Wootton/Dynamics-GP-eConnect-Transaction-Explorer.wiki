@@ -1,5 +1,27 @@
 The Editor is the most complex part of the user interface. It is where the values for eConnect nodes and elements are entered.
 
+# Editor Columns
+
+   ![Main Form Editor Columns](https://github.com/srw42/eConnect-Transaction-Explorer/blob/main/Main_Form_Editor_Columns.png?raw=true "Main Form Editor Columns") 
+
+## Element Number
+This is the element number of each displayed element. Note that the numbers may not be contiguous due to some elements not being displayed. Element numbers start at zero and go up.
+## Name
+The element's name.
+## Value
+The element's value.
+## Lookup/Get Next Value
+If there is a button displayed in the Value column, it will be used to select a value to use for this element. Details about the different selection types are below.
+## Data Type
+The element's data type.
+## Default Value
+A default value for the element. Not all elements have default values, especially required elements.
+## Required
+Whether the element is required. Y = Required, N = Not required.
+## Description
+This is the description that was provided by Microsoft in the eConnect manuals.
+
+
 # Selecting eConnect Nodes to Edit
 Checking an eConnect node in the Tree will cause the eConnect node to be displayed in the Editor. Each eConnect node is contained in its own Editor tab.
 
