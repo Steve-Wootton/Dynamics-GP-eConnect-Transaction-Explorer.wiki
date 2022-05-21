@@ -4,4 +4,4 @@ The Main form contains six main areas: Header, Footer, Tree, Editor, eConnect XM
 
 Each is covered in its own section.
 
-Between sections are green resizing bars. Clicking and dragging on a green bar will resize the areas.
+Between sections are green resizing bars. Clicking and dragging on a green bar will resize the adjacent areas.
