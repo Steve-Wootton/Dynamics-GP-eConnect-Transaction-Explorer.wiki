@@ -1,6 +1,6 @@
 * Navigate to the Releases page and select a release.
 * Download the ZIP file.
-* Extract and run the MSI file.
+* Extract and run the MSI file in the ZIP file.
   * Click Next on the installation wizard form:
   
       ![Welcome To The eConnect Transaction Explorer Installation Wizard](https://github.com/Steve-Wootton/eConnect-Transaction-Explorer/blob/main/screenshots/Setup_1.png "Welcome To The eConnect Transaction Explorer Installation Wizard")  
