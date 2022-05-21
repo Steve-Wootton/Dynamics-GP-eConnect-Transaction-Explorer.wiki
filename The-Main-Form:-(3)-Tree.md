@@ -10,12 +10,12 @@ On the right is the same GLTransactionType, but this time the Line node has been
 
 | GL Transaction - Closed | GL Transaction - Header Expanded| GL Transaction - Line Item Expanded| 
 | ----------------------- | ---------------------------- | -------------------------- |
-| ![GL Transaction - Closed](https://github.com/srw42/eConnect-Transaction-Explorer/blob/main/Tree_Area_GL_Transaction_Closed.png) | ![GL Transaction - Header Open](https://github.com/srw42/eConnect-Transaction-Explorer/blob/main/Tree_Area_GL_Transaction_taGLTransactionHeaderInsert_Open.png) | ![GL Transaction - Line Open](https://github.com/srw42/eConnect-Transaction-Explorer/blob/main/Tree_Area_GL_Transaction_taGLTransactionLineInsert_Items_Open.png) |
+| ![GL Transaction - Closed](https://github.com/Steve-Wootton/eConnect-Transaction-Explorer/blob/main/screenshots/Tree_Area_GL_Transaction_Closed.png) | ![GL Transaction - Header Open](https://github.com/Steve-Wootton/eConnect-Transaction-Explorer/blob/main/screenshots/Tree_Area_GL_Transaction_taGLTransactionHeaderInsert_Open.png) | ![GL Transaction - Line Open](https://github.com/Steve-Wootton/eConnect-Transaction-Explorer/blob/main/screenshots/Tree_Area_GL_Transaction_taGLTransactionLineInsert_Items_Open.png) |
 
 ## Selecting/Deselecting Multiple Nodes
 Right-clicking on an eConnect element will display a context menu with three options:
 
-![Tree Context Menu](https://github.com/srw42/eConnect-Transaction-Explorer/blob/main/Main_Form_Tree_ContextMenu.png?raw=true "Tree Context Menu")
+![Tree Context Menu](https://github.com/Steve-Wootton/eConnect-Transaction-Explorer/blob/main/screenshots/Main_Form_Tree_ContextMenu.png?raw=true "Tree Context Menu")
 
 ### Select All Elements
 Selecting this menu entry will cause all elements at the current level of the tree to be selected. All elements will be displayed in the Editor.
