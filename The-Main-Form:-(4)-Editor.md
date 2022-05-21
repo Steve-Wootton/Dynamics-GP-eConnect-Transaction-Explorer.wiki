@@ -2,7 +2,7 @@ The Editor is the most complex part of the user interface. It is where the value
 
 # Editor Columns
 
-   ![Main Form Editor Columns](https://github.com/srw42/eConnect-Transaction-Explorer/blob/main/Main_Form_Editor_Columns.png?raw=true "Main Form Editor Columns") 
+   ![Main Form Editor Columns](https://github.com/Steve-Wootton/eConnect-Transaction-Explorer/blob/main/screenshots/Main_Form_Editor_Columns.png?raw=true "Main Form Editor Columns") 
 
 ## Element Number
 This is the element number of each displayed element. Note that the numbers may not be contiguous due to some elements not being displayed. Element numbers start at zero and go up.
@@ -31,15 +31,15 @@ Line item nodes have an extra level in the Tree. The checkbox for this extra lev
 
 In the following example, the taGLTransactionHeaderInsert and the taGLTransactionLineInsert_Items nodes are checked, and there are now corresponding tabs in the Editor for both. The currently selected tab is highlighted with yellow text.
 
-   ![Main Form GLTransactionHeaderInsert Intial](https://github.com/srw42/eConnect-Transaction-Explorer/blob/main/Main_Form_GLTransactionHeaderInsert_Initial.png?raw=true "Main Form GLTransactionHeaderInsert Intial") 
+   ![Main Form GLTransactionHeaderInsert Intial](https://github.com/Steve-Wootton/eConnect-Transaction-Explorer/blob/main/screenshots/Main_Form_GLTransactionHeaderInsert_Initial.png?raw=true "Main Form GLTransactionHeaderInsert Intial") 
 
-   ![Main Form GLTransactionLineInsert Intial](https://github.com/srw42/eConnect-Transaction-Explorer/blob/main/Main_Form_GLTransactionLineInsert_Initial.png?raw=true "Main Form GLTransactionLineInsert Intial") 
+   ![Main Form GLTransactionLineInsert Intial](https://github.com/Steve-Wootton/eConnect-Transaction-Explorer/blob/main/screenshots/Main_Form_GLTransactionLineInsert_Initial.png?raw=true "Main Form GLTransactionLineInsert Intial") 
 
 Since we are just starting with the transaction, only the required elements are currently displayed in the editor. This can be changed by expanding one of the eConnect nodes in the Tree and checking an element. As soon as it is checked it will be displayed in the editor.
 
 For example, the ACTNUMST and DSCRIPTN elements have been checked under the GLTransactionLineInsert node in the Tree, and are now displayed in the editor.
 
-   ![Main Form GLTransactionLineInsert Account And Description Checked](https://github.com/srw42/eConnect-Transaction-Explorer/blob/main/Main_Form_GLTransactionLineInsert_Account_And_Description_Checked.png?raw=true "Main Form GLTransactionLineInsert Account And Description Checked") 
+   ![Main Form GLTransactionLineInsert Account And Description Checked](https://github.com/Steve-Wootton/eConnect-Transaction-Explorer/blob/main/screenshots/Main_Form_GLTransactionLineInsert_Account_And_Description_Checked.png?raw=true "Main Form GLTransactionLineInsert Account And Description Checked") 
 
 Note that required elements are displayed with bold text and a darker background while normal elements are displayed with regular text and a lighter background.
 
@@ -56,11 +56,11 @@ The combo box value cells are indicated by a down-arrow button on the right side
 
 Closed Combobox:
 
-   ![Combobox Closed](https://github.com/srw42/eConnect-Transaction-Explorer/blob/main/Main_Form_Editor_ComboBox_Closed.png?raw=true "Combobox Closed") 
+   ![Combobox Closed](https://github.com/Steve-Wootton/eConnect-Transaction-Explorer/blob/main/screenshots/Main_Form_Editor_ComboBox_Closed.png?raw=true "Combobox Closed") 
    
 Open Combobox:
 
-   ![Combobox Open](https://github.com/srw42/eConnect-Transaction-Explorer/blob/main/Main_Form_Editor_ComboBox_Open.png?raw=true "Combobox Open") 
+   ![Combobox Open](https://github.com/Steve-Wootton/eConnect-Transaction-Explorer/blob/main/screenshots/Main_Form_Editor_ComboBox_Open.png?raw=true "Combobox Open") 
 
 Note that only those values that are described in the Description column are available to select.
 
@@ -69,27 +69,27 @@ The date value cells are indicated by a  will present a pop-up calendar when the
 
 Closed Date:
 
-   ![Date Closed](https://github.com/srw42/eConnect-Transaction-Explorer/blob/main/Main_Form_Editor_Date_Closed.png?raw=true "Date Closed") 
+   ![Date Closed](https://github.com/Steve-Wootton/eConnect-Transaction-Explorer/blob/main/screenshots/Main_Form_Editor_Date_Closed.png?raw=true "Date Closed") 
    
 Open Date:
 
-   ![Date Open](https://github.com/srw42/eConnect-Transaction-Explorer/blob/main/Main_Form_Editor_Date_Open.png?raw=true "Date Open") 
+   ![Date Open](https://github.com/Steve-Wootton/eConnect-Transaction-Explorer/blob/main/screenshots/Main_Form_Editor_Date_Open.png?raw=true "Date Open") 
 
 Note that today's date is used as a default value for a date field.
 
 ## Get Next Value From GP
 There are some data value cells that can be populated by the next available value in GP, such as the GL number or the next SOP number. These are indicated by a button with a curved down-arrow icon. Clicking on the button will get the next available value from GP. 
 
-   ![Next Value Closed](https://github.com/srw42/eConnect-Transaction-Explorer/blob/main/Main_Form_Editor_GetNextValue_Closed.png?raw=true "Next Value Closed") 
+   ![Next Value Closed](https://github.com/Steve-Wootton/eConnect-Transaction-Explorer/blob/main/screenshots/Main_Form_Editor_GetNextValue_Closed.png?raw=true "Next Value Closed") 
    
 A popup window will appear asking for verification. Clicking on the OK button will proceed with getting the next value from GP, which will usually mean that the next value in GP will be incremented by one. Clicking on the Cancel button will cancel the operation.
 
-   ![Next Value Open](https://github.com/srw42/eConnect-Transaction-Explorer/blob/main/Main_Form_Editor_GetNextValue_Open.png?raw=true "Next Value Open") 
+   ![Next Value Open](https://github.com/Steve-Wootton/eConnect-Transaction-Explorer/blob/main/screenshots/Main_Form_Editor_GetNextValue_Open.png?raw=true "Next Value Open") 
 
 ## Value Lookups From GP
 There are some data value cells that can be populated by querying for an existing value in GP, such as customer information, tax information, etc. These are indicated by a button with a magnifying glass icon. Clicking on the button will cause the Lookup form to be displayed. 
 
-   ![Lookup Value Closed](https://github.com/srw42/eConnect-Transaction-Explorer/blob/main/Main_Form_Editor_LookupValue_Closed.png?raw=true "Lookup Value Closed") 
+   ![Lookup Value Closed](https://github.com/Steve-Wootton/eConnect-Transaction-Explorer/blob/main/screenshots/Main_Form_Editor_LookupValue_Closed.png?raw=true "Lookup Value Closed") 
 
 Please refer to the The Lookup Form page for more information about how the Lookup form works.
 # Line Item Nodes
@@ -100,7 +100,7 @@ In eConnect, there can be more than one line item for a transaction. Therefore, 
 ## Selected Checkbox and Item Number For Line Items
 In the upper-left corner of each line item node in the Editor there is a checkbox and a number:
 
-   ![Main Form - Editor - Selected Checkbox And Item Number](https://github.com/srw42/eConnect-Transaction-Explorer/blob/main/Main_Form_GLTransactionLineInsert_Initial_Selected_Checkbox_and_Item_Number.png?raw=true "Main Form - Editor - Selected Checkbox and Item Number") 
+   ![Main Form - Editor - Selected Checkbox And Item Number](https://github.com/Steve-Wootton/eConnect-Transaction-Explorer/blob/main/screenshots/Main_Form_GLTransactionLineInsert_Initial_Selected_Checkbox_and_Item_Number.png?raw=true "Main Form - Editor - Selected Checkbox and Item Number") 
 
 The checkbox is for selecting line items for duplication or deletion while the number is the index of the item. The first line item has a number of zero, the second line item has a number of one, and so on. Deleting a line item will cause subsequent line items to be renumbered.
 
@@ -108,7 +108,7 @@ The checkbox is for selecting line items for duplication or deletion while the n
 
 Looking at the GLTransactionLineInsert node in the editor, there are three icons just above the grid. From left to right, these buttons create new nodes, duplicate selected nodes, and delete selected nodes.
 
-   ![Main Form - Editor - Create, Duplicate, And Delete Controls](https://github.com/srw42/eConnect-Transaction-Explorer/blob/main/Main_Form_Editor_Create_Duplicate_And_Delete_Controls.png?raw=true "Main Form - Editor - Create, Duplicate, And Delete Controls") 
+   ![Main Form - Editor - Create, Duplicate, And Delete Controls](https://github.com/Steve-Wootton/eConnect-Transaction-Explorer/blob/main/screenshots/Main_Form_Editor_Create_Duplicate_And_Delete_Controls.png?raw=true "Main Form - Editor - Create, Duplicate, And Delete Controls") 
 
 These icons are disabled and are grayed out for non-line item nodes.
 
@@ -145,11 +145,11 @@ To replicate values in one eConnect node (source node), to all other nodes (targ
   * PHNUMBR1
   * PHNUMBR2
 
-   ![Main Form_Editor_SopHdrIvcInsert_Replicate_Start](https://github.com/srw42/eConnect-Transaction-Explorer/blob/main/Main_Form_Editor_SopHdrIvcInsert_Replicate_Start.png?raw=true "Main Form Editor SopHdrIvcInsert Replicate Start")
+   ![Main Form_Editor_SopHdrIvcInsert_Replicate_Start](https://github.com/Steve-Wootton/eConnect-Transaction-Explorer/blob/main/screenshots/Main_Form_Editor_SopHdrIvcInsert_Replicate_Start.png?raw=true "Main Form Editor SopHdrIvcInsert Replicate Start")
 
 Looking at the line item, we can see that several of the elements have values that are replicated from the header. Unfortunately, some elements are not named consistently. For example, there are three phone number elements in the header: PHNUMBR1, PHNUMBR2, and PHNUMBR3. Those same elements in the line items are named PHONE1, PHONE2, and PHONE3. There are other cases of inconsistencies in other eConnect transactions, such as FAX and FAXNUMBER. The eConnect Transaction Explorer application uses a set of synonyms that attempt to ensure that replication of data occurs even when there are inconsistencies.
 
-   ![Main Form_Editor_SopLineIvcInsert_Replicate_End](https://github.com/srw42/eConnect-Transaction-Explorer/blob/main/Main_Form_Editor_SopLineIvcInsert_Replicate_End.png?raw=true "Main Form Editor SopLineIvcInsert Replicate End")
+   ![Main Form_Editor_SopLineIvcInsert_Replicate_End](https://github.com/Steve-Wootton/eConnect-Transaction-Explorer/blob/main/screenshots/Main_Form_Editor_SopLineIvcInsert_Replicate_End.png?raw=true "Main Form Editor SopLineIvcInsert Replicate End")
 
 > Note that I have set up synonyms for the following sets of names:
 > * PHONE1, PHNUMBR1
