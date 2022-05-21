@@ -15,6 +15,9 @@ This will save the current contents of the eConnect Transaction Explorer to a st
 ## Save eConnect File As...
 This will save the current contents of the eConnect Transaction Explorer to a standard eConnect XML file. The application will prompt for the folder and filename.
 
+## Close
+Clicking this will close the application.
+
 # Edit
 
    ![Main Menu - Edit](https://github.com/Steve-Wootton/eConnect-Transaction-Explorer/blob/main/screenshots/Main_Form_Main_Menu_Edit.png?raw=true "Main Menu - Edit") 
