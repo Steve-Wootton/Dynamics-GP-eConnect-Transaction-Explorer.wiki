@@ -2,7 +2,7 @@ The Main Menu contains three selections: File, Edit, and eConnect Transactions.
 
 # File
 
-   ![Main Menu - File](https://github.com/srw42/eConnect-Transaction-Explorer/blob/main/Main_Form_Main_Menu_File.png?raw=true "Main Menu - File") 
+   ![Main Menu - File](https://github.com/Steve-Wootton/eConnect-Transaction-Explorer/blob/main/screenshots/Main_Form_Main_Menu_File.png?raw=true "Main Menu - File") 
 
 ## Load eConnect File
 This will load a standard eConnect XML file into the eConnect Transaction Explorer. This file can be a file that has been created by the eConnect Transation Explorer or by some other application.
@@ -17,7 +17,7 @@ This will save the current contents of the eConnect Transaction Explorer to a st
 
 # Edit
 
-   ![Main Menu - Edit](https://github.com/srw42/eConnect-Transaction-Explorer/blob/main/Main_Form_Main_Menu_Edit.png?raw=true "Main Menu - Edit") 
+   ![Main Menu - Edit](https://github.com/Steve-Wootton/eConnect-Transaction-Explorer/blob/main/screenshots/Main_Form_Main_Menu_Edit.png?raw=true "Main Menu - Edit") 
 
 ## Settings
 Selecting Edit->Settings will launch the Settings Form, which is described in a separate section.
@@ -29,6 +29,6 @@ Clicking on eConnect Transactions in the main menu will cause a dropdown menu to
 
 Below is an example showing the "GL - General Ledger" schema selected and the submenu of available GL transaction types.
 
-   ![Select eConnect Transactions](https://github.com/srw42/eConnect-Transaction-Explorer/blob/main/Select_eConnect_Transaction.png?raw=true "Select eConnect Transactions") 
+   ![Select eConnect Transactions](https://github.com/Steve-Wootton/eConnect-Transaction-Explorer/blob/main/screenshots/Select_eConnect_Transaction.png?raw=true "Select eConnect Transactions") 
    
 Selecting a new eConnect transaction while an eConnect transaction is currently loaded will result in a request to save the current transaction, but only if there have been changes made to the current transaction.
