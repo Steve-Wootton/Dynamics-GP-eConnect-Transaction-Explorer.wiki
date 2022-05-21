@@ -2,12 +2,12 @@
 The Lookup form allows the user to query GP for current values and to select those values when populating an eConnect transaction. In the following example, we are using the Lookup form to get a current Batch ID from GP.
 
 Clicking on the magnifying glass on the BACHNUMB cell will open the Lookup form, which will display a list of the available Batches.
-   ![Lookup Form](https://github.com/srw42/eConnect-Transaction-Explorer/blob/main/Lookup_Form.png?raw=true "Lookup Form") 
+   ![Lookup Form](https://github.com/Steve-Wootton/eConnect-Transaction-Explorer/blob/main/screenshots/Lookup_Form.png?raw=true "Lookup Form") 
 
 ### Sorting and Filtering
 Each of the displayed columns is sortable and filterable. Clicking the downarrow in the column header will display the filter form, which allows the user to sort the list and to filter values.
 
-   ![Lookup Form_Filter_Open](https://github.com/srw42/eConnect-Transaction-Explorer/blob/main/Lookup_Form_Filter_Open.png?raw=true "Lookup Form Filter Open") 
+   ![Lookup Form_Filter_Open](https://github.com/Steve-Wootton/eConnect-Transaction-Explorer/blob/main/screenshots/Lookup_Form_Filter_Open.png?raw=true "Lookup Form Filter Open") 
 
 ### Selecting Values to Return
 
@@ -25,7 +25,7 @@ Also, some information displayed by the Lookup form is not directly useful for e
   * The entire row of cells will be selected by clicking on the row header.
   * Double-clicking either a row or a cell will cause the form to close and the selected values to be returned.
 
-   ![Lookup Form_Row_Selected](https://github.com/srw42/eConnect-Transaction-Explorer/blob/main/Lookup_Form_Row_Selected.png?raw=true "Lookup Form Row Selected")
+   ![Lookup Form_Row_Selected](https://github.com/Steve-Wootton/eConnect-Transaction-Explorer/blob/main/screenshots/Lookup_Form_Row_Selected.png?raw=true "Lookup Form Row Selected")
    
 ### What Happens to the Selected Values
 
@@ -33,12 +33,12 @@ The names of the returned values are used to determine which eConnect elements t
 
 A more complex example is a SOP Header and its customer information. Here is an empty taSopHdrIvcInsert transaction:
 
-   ![Main Form_Editor_SopHdrIvcInsert_Empty](https://github.com/srw42/eConnect-Transaction-Explorer/blob/main/Main_Form_Editor_SopHdrIvcInsert_Empty.png?raw=true "Main Form Editor SopHdrIvcInsert Empty")
+   ![Main Form_Editor_SopHdrIvcInsert_Empty](https://github.com/Steve-Wootton/eConnect-Transaction-Explorer/blob/main/screenshots/Main_Form_Editor_SopHdrIvcInsert_Empty.png?raw=true "Main Form Editor SopHdrIvcInsert Empty")
 
 Clicking on the magnifying glass on the CUSTNMBR value cell will launch the Lookup form with a list of available customers. This list includes not just the customer ID (CUSTNMBR), but name, address, phone numbers, etc. In this example, we select the entire row for AARONFIT001:
 
-   ![Lookup Form_Lookup_Customer](https://github.com/srw42/eConnect-Transaction-Explorer/blob/main/Lookup_Form_Lookup_Customer.png?raw=true "Lookup Form Lookup Customer")
+   ![Lookup Form_Lookup_Customer](https://github.com/Steve-Wootton/eConnect-Transaction-Explorer/blob/main/screenshots/Lookup_Form_Lookup_Customer.png?raw=true "Lookup Form Lookup Customer")
 
 When we return to the main form, we will see that several eConnect elements have been populated with values that were selected in the Lookup form:
 
-   ![Main Form_Editor_SopHdrIvcInsert_Customer_Populated](https://github.com/srw42/eConnect-Transaction-Explorer/blob/main/Main_Form_Editor_SopHdrIvcInsert_Customer_Populated.png?raw=true "Main Form Editor SopHdrIvcInsert Customer Populated")
+   ![Main Form_Editor_SopHdrIvcInsert_Customer_Populated](https://github.com/Steve-Wootton/eConnect-Transaction-Explorer/blob/main/screenshots/Main_Form_Editor_SopHdrIvcInsert_Customer_Populated.png?raw=true "Main Form Editor SopHdrIvcInsert Customer Populated")
