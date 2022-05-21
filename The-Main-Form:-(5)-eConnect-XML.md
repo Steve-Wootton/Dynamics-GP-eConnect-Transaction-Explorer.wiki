@@ -6,7 +6,7 @@ The contents of the eConnect XML Display Area are identical to the contents of a
 ## Controls
 There are three eConnect controls: the Execute button, the Clear button and a Copy To Clipboard button.
 
-   ![Main_Form_eConnect_XML_Controls](https://github.com/srw42/eConnect-Transaction-Explorer/blob/main/Main_Form_eConnect_XML_Controls.png?raw=true "Main Form eConnect XML Controls")
+   ![Main_Form_eConnect_XML_Controls](https://github.com/Steve-Wootton/eConnect-Transaction-Explorer/blob/main/screenshots/Main_Form_eConnect_XML_Controls.png?raw=true "Main Form eConnect XML Controls")
 
 ### Execute Button
 Clicking on the Execute button will attempt to execute the eConnect XML. Whether the data is commited or not is controled by the Commit Successful Transaction Checkbox that is described below. The results of the execution are displayed in the Results Area.
@@ -23,7 +23,7 @@ The eConnect XML Display Area has a Copy to Clipboard button that will copy the 
 Here is an exmple. We have a GL transaction with a header and two line items. The contents of the Editor are reflected in the eConnect XML:
 
 Here is the header in the Editor and in the eConnect XML:
-   ![Main_Form_Editor_And_XML_GLHeader](https://github.com/srw42/eConnect-Transaction-Explorer/blob/main/Main_Form_Editor_And_XML_GLHeader.png?raw=true "Main Form Editor and XML GLHeader")
+   ![Main_Form_Editor_And_XML_GLHeader](https://github.com/Steve-Wootton/eConnect-Transaction-Explorer/blob/main/screenshots/Main_Form_Editor_And_XML_GLHeader.png?raw=true "Main Form Editor and XML GLHeader")
 
 Here are the line items in the Editor and in the eConnect XML:
-   ![Main_Form_Editor_And_XML_GLLineItems](https://github.com/srw42/eConnect-Transaction-Explorer/blob/main/Main_Form_Editor_And_XML_GLLineItems.png?raw=true "Main Form Editor and XML GLLineItems")
+   ![Main_Form_Editor_And_XML_GLLineItems](https://github.com/Steve-Wootton/eConnect-Transaction-Explorer/blob/main/screenshots/Main_Form_Editor_And_XML_GLLineItems.png?raw=true "Main Form Editor and XML GLLineItems")
