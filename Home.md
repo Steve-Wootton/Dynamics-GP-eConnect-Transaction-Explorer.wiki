@@ -1,4 +1,4 @@
-The eConnect Transaction Explorer is a graphical front end application for Microsoft Dynamics GP eConnect.
+The eConnect Transaction Explorer is a graphical front end application for Microsoft Dynamics GP eConnect. It allows you to easily compose and test eConnect transactions with GP.
 
 ## Overview
 Microsoft Dynamics Great Plains, or simply *GP*, has an API that is referred to as *eConnect*. eConnect is based on XML-formatted messages and is primarily used to move data into GP. It provides similar functionality to what is available through the standard GP user interface, with some exceptions.
